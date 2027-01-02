@@ -1,6 +1,7 @@
 ## SigmaOS-eza
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-eza — Development Plan
 - [eza_Wiki](eza_Wiki.md) — SigmaOS-eza Component Wiki
 
 ## Fleet
