@@ -1,0 +1,1 @@
+**SigmaOS-eza** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-eza) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-eza/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
